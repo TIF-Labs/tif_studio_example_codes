@@ -1,0 +1,13 @@
+{
+    "scratch/hello-world.ob": "Tiffy greets you with a \"Hello, World!\" message.",
+    "scratch/move-and-bounce.ob": "Tiffy moves across the stage and bounces off edges.",
+    "scratch/keyboard-mover.ob": "Move Tiffy around using the arrow keys.",
+    "scratch/click-counter.ob": "Click Tiffy to increment the score counter.",
+    "arduino/ard.ob": "Arduino Uno starter example project.",
+    "arduino/blink-led.ob": "Blink the built-in LED on Pin 13 every second.",
+    "arduino/serial-hello.ob": "Print \"Hello from Arduino!\" to the Serial Monitor.",
+    "esp32/blink-led.ob": "Blink the built-in LED on Pin 2 every second.",
+    "esp32/serial-hello.ob": "Print \"Hello from ESP32!\" to the Serial Monitor.",
+    "esp32/project.ob": "ESP32 starter example project.",
+    "esp32/esp.ob": "ESP32 starter example project."
+}
