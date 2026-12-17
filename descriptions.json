@@ -22,5 +22,10 @@
     "ai-ml/Talking Character.ob": "Create an interactive talking character with speech or text-to-speech.",
     "ai-ml/Virtual Finger Drawing.ob": "Draw on the stage in real time using finger tracking.",
     "ai-ml/Virtual Motion-Controlled Drum Kit.ob": "Play a virtual drum kit using motion detection.",
-    "ai-ml/Virtual Sunglasses Filter.ob": "Apply virtual sunglasses to your face using face detection."
+    "ai-ml/Virtual Sunglasses Filter.ob": "Apply virtual sunglasses to your face using face detection.",
+    "microbit/Button Controlled Display.ob": "Control the micro:bit LED display using buttons A and B.",
+    "microbit/Digital Dice.ob": "Roll a digital dice on the micro:bit LED matrix by shaking it.",
+    "microbit/Digital Stopwatch.ob": "Measure elapsed time with a digital stopwatch on micro:bit.",
+    "microbit/Rock Paper Scissors Game.ob": "Play Rock Paper Scissors on micro:bit using shake gestures.",
+    "microbit/Temperature Display.ob": "Read and display the ambient temperature on the micro:bit LED matrix."
 }
